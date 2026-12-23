@@ -1,0 +1,3514 @@
+[
+  {
+    "id": 1,
+    "slug": "saten-midi-elbise-ekru-1",
+    "name": "Saten Midi Elbise",
+    "description": "Saten Midi Elbise, ekru renkte, Nora Atelier koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "elbise",
+    "brandSlug": "nora-atelier",
+    "price": 1859.99,
+    "oldPrice": null,
+    "color": "#e9e1d3",
+    "colorName": "Ekru",
+    "gallery": [
+      "#e9e1d3",
+      "#dbd3c5",
+      "#f5eddf"
+    ],
+    "sizes": [
+      "34",
+      "36",
+      "38",
+      "40",
+      "42",
+      "44"
+    ],
+    "rating": 4.5,
+    "reviewCount": 69,
+    "isNew": false,
+    "campaignSlugs": []
+  },
+  {
+    "id": 2,
+    "slug": "kruvaze-elbise-antrasit-2",
+    "name": "Kruvaze Elbise",
+    "description": "Kruvaze Elbise, antrasit renkte, Twist Denim koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "elbise",
+    "brandSlug": "twist-denim",
+    "price": 1739.99,
+    "oldPrice": 2329.99,
+    "color": "#4a4a4f",
+    "colorName": "Antrasit",
+    "gallery": [
+      "#4a4a4f",
+      "#3c3c41",
+      "#56565b"
+    ],
+    "sizes": [
+      "34",
+      "36",
+      "38",
+      "40",
+      "42",
+      "44"
+    ],
+    "rating": 4.2,
+    "reviewCount": 99,
+    "isNew": false,
+    "campaignSlugs": [
+      "sweet-november",
+      "sezon-sonu"
+    ]
+  },
+  {
+    "id": 3,
+    "slug": "firfirli-mini-elbise-pudra-3",
+    "name": "Fırfırlı Mini Elbise",
+    "description": "Fırfırlı Mini Elbise, pudra renkte, Lume koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "elbise",
+    "brandSlug": "lume",
+    "price": 2309.99,
+    "oldPrice": null,
+    "color": "#e8d5cf",
+    "colorName": "Pudra",
+    "gallery": [
+      "#e8d5cf",
+      "#dac7c1",
+      "#f4e1db"
+    ],
+    "sizes": [
+      "34",
+      "36",
+      "38",
+      "40",
+      "42",
+      "44"
+    ],
+    "rating": 3.8,
+    "reviewCount": 200,
+    "isNew": true,
+    "campaignSlugs": [
+      "yeni-sezon"
+    ]
+  },
+  {
+    "id": 4,
+    "slug": "kemerli-gomlek-elbise-kahve-4",
+    "name": "Kemerli Gömlek Elbise",
+    "description": "Kemerli Gömlek Elbise, kahve renkte, Twist Active koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "elbise",
+    "brandSlug": "twist-active",
+    "price": 1999.99,
+    "oldPrice": null,
+    "color": "#6b5d52",
+    "colorName": "Kahve",
+    "gallery": [
+      "#6b5d52",
+      "#5d4f44",
+      "#77695e"
+    ],
+    "sizes": [
+      "34",
+      "36",
+      "38",
+      "40",
+      "42",
+      "44"
+    ],
+    "rating": 4.2,
+    "reviewCount": 334,
+    "isNew": true,
+    "campaignSlugs": [
+      "yeni-sezon"
+    ]
+  },
+  {
+    "id": 5,
+    "slug": "orme-kalem-elbise-yesil-5",
+    "name": "Örme Kalem Elbise",
+    "description": "Örme Kalem Elbise, yeşil renkte, Twist Up koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "elbise",
+    "brandSlug": "twist-up",
+    "price": 979.99,
+    "oldPrice": null,
+    "color": "#6f8a75",
+    "colorName": "Yeşil",
+    "gallery": [
+      "#6f8a75",
+      "#617c67",
+      "#7b9681"
+    ],
+    "sizes": [
+      "34",
+      "36",
+      "38",
+      "40",
+      "42",
+      "44"
+    ],
+    "rating": 3.9,
+    "reviewCount": 24,
+    "isNew": true,
+    "campaignSlugs": [
+      "yeni-sezon"
+    ]
+  },
+  {
+    "id": 6,
+    "slug": "drapeli-abiye-elbise-bej-6",
+    "name": "Drapeli Abiye Elbise",
+    "description": "Drapeli Abiye Elbise, bej renkte, Mira & Co koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "elbise",
+    "brandSlug": "mira-co",
+    "price": 1199.99,
+    "oldPrice": null,
+    "color": "#d9cfc4",
+    "colorName": "Bej",
+    "gallery": [
+      "#d9cfc4",
+      "#cbc1b6",
+      "#e5dbd0"
+    ],
+    "sizes": [
+      "34",
+      "36",
+      "38",
+      "40",
+      "42",
+      "44"
+    ],
+    "rating": 3.5,
+    "reviewCount": 69,
+    "isNew": false,
+    "campaignSlugs": []
+  },
+  {
+    "id": 7,
+    "slug": "saten-midi-elbise-lacivert-7",
+    "name": "Saten Midi Elbise",
+    "description": "Saten Midi Elbise, lacivert renkte, Twist Studio koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "elbise",
+    "brandSlug": "twist-studio",
+    "price": 2249.99,
+    "oldPrice": null,
+    "color": "#2b3655",
+    "colorName": "Lacivert",
+    "gallery": [
+      "#2b3655",
+      "#1d2847",
+      "#374261"
+    ],
+    "sizes": [
+      "34",
+      "36",
+      "38",
+      "40",
+      "42",
+      "44"
+    ],
+    "rating": 4,
+    "reviewCount": 179,
+    "isNew": false,
+    "campaignSlugs": []
+  },
+  {
+    "id": 8,
+    "slug": "kruvaze-elbise-kirmizi-8",
+    "name": "Kruvaze Elbise",
+    "description": "Kruvaze Elbise, kırmızı renkte, Twist Basic koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "elbise",
+    "brandSlug": "twist-basic",
+    "price": 959.99,
+    "oldPrice": 1259.99,
+    "color": "#b3202f",
+    "colorName": "Kırmızı",
+    "gallery": [
+      "#b3202f",
+      "#a51221",
+      "#bf2c3b"
+    ],
+    "sizes": [
+      "34",
+      "36",
+      "38",
+      "40",
+      "42",
+      "44"
+    ],
+    "rating": 3.9,
+    "reviewCount": 258,
+    "isNew": false,
+    "campaignSlugs": [
+      "sweet-november"
+    ]
+  },
+  {
+    "id": 9,
+    "slug": "firfirli-mini-elbise-siyah-9",
+    "name": "Fırfırlı Mini Elbise",
+    "description": "Fırfırlı Mini Elbise, siyah renkte, Nora Atelier koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "elbise",
+    "brandSlug": "nora-atelier",
+    "price": 1229.99,
+    "oldPrice": null,
+    "color": "#2a2a2a",
+    "colorName": "Siyah",
+    "gallery": [
+      "#2a2a2a",
+      "#1c1c1c",
+      "#363636"
+    ],
+    "sizes": [
+      "34",
+      "36",
+      "38",
+      "40",
+      "42",
+      "44"
+    ],
+    "rating": 4.8,
+    "reviewCount": 203,
+    "isNew": false,
+    "campaignSlugs": []
+  },
+  {
+    "id": 10,
+    "slug": "kemerli-gomlek-elbise-bordo-10",
+    "name": "Kemerli Gömlek Elbise",
+    "description": "Kemerli Gömlek Elbise, bordo renkte, Twist Denim koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "elbise",
+    "brandSlug": "twist-denim",
+    "price": 1229.99,
+    "oldPrice": 1519.99,
+    "color": "#7d2e3c",
+    "colorName": "Bordo",
+    "gallery": [
+      "#7d2e3c",
+      "#6f202e",
+      "#893a48"
+    ],
+    "sizes": [
+      "34",
+      "36",
+      "38",
+      "40",
+      "42",
+      "44"
+    ],
+    "rating": 4.5,
+    "reviewCount": 272,
+    "isNew": true,
+    "campaignSlugs": [
+      "sweet-november",
+      "yeni-sezon"
+    ]
+  },
+  {
+    "id": 11,
+    "slug": "orme-kalem-elbise-tas-11",
+    "name": "Örme Kalem Elbise",
+    "description": "Örme Kalem Elbise, taş renkte, Lume koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "elbise",
+    "brandSlug": "lume",
+    "price": 2009.99,
+    "oldPrice": null,
+    "color": "#b8b0a6",
+    "colorName": "Taş",
+    "gallery": [
+      "#b8b0a6",
+      "#aaa298",
+      "#c4bcb2"
+    ],
+    "sizes": [
+      "34",
+      "36",
+      "38",
+      "40",
+      "42",
+      "44"
+    ],
+    "rating": 4.9,
+    "reviewCount": 172,
+    "isNew": true,
+    "campaignSlugs": [
+      "yeni-sezon"
+    ]
+  },
+  {
+    "id": 12,
+    "slug": "drapeli-abiye-elbise-mavi-12",
+    "name": "Drapeli Abiye Elbise",
+    "description": "Drapeli Abiye Elbise, mavi renkte, Twist Active koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "elbise",
+    "brandSlug": "twist-active",
+    "price": 2409.99,
+    "oldPrice": 2849.99,
+    "color": "#9fb0c0",
+    "colorName": "Mavi",
+    "gallery": [
+      "#9fb0c0",
+      "#91a2b2",
+      "#abbccc"
+    ],
+    "sizes": [
+      "34",
+      "36",
+      "38",
+      "40",
+      "42",
+      "44"
+    ],
+    "rating": 4,
+    "reviewCount": 192,
+    "isNew": true,
+    "campaignSlugs": [
+      "sweet-november",
+      "yeni-sezon"
+    ]
+  },
+  {
+    "id": 13,
+    "slug": "oversize-triko-kazak-kahve-13",
+    "name": "Oversize Triko Kazak",
+    "description": "Oversize Triko Kazak, kahve renkte, Twist Denim koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "triko-kazak",
+    "brandSlug": "twist-denim",
+    "price": 1469.99,
+    "oldPrice": null,
+    "color": "#6b5d52",
+    "colorName": "Kahve",
+    "gallery": [
+      "#6b5d52",
+      "#5d4f44",
+      "#77695e"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "rating": 4.6,
+    "reviewCount": 373,
+    "isNew": true,
+    "campaignSlugs": [
+      "yeni-sezon"
+    ]
+  },
+  {
+    "id": 14,
+    "slug": "fitilli-triko-hirka-yesil-14",
+    "name": "Fitilli Triko Hırka",
+    "description": "Fitilli Triko Hırka, yeşil renkte, Lume koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "triko-kazak",
+    "brandSlug": "lume",
+    "price": 1109.99,
+    "oldPrice": null,
+    "color": "#6f8a75",
+    "colorName": "Yeşil",
+    "gallery": [
+      "#6f8a75",
+      "#617c67",
+      "#7b9681"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "rating": 4.3,
+    "reviewCount": 328,
+    "isNew": true,
+    "campaignSlugs": [
+      "yeni-sezon"
+    ]
+  },
+  {
+    "id": 15,
+    "slug": "bogazli-kazak-bej-15",
+    "name": "Boğazlı Kazak",
+    "description": "Boğazlı Kazak, bej renkte, Twist Active koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "triko-kazak",
+    "brandSlug": "twist-active",
+    "price": 929.99,
+    "oldPrice": null,
+    "color": "#d9cfc4",
+    "colorName": "Bej",
+    "gallery": [
+      "#d9cfc4",
+      "#cbc1b6",
+      "#e5dbd0"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "rating": 4.9,
+    "reviewCount": 173,
+    "isNew": false,
+    "campaignSlugs": []
+  },
+  {
+    "id": 16,
+    "slug": "v-yaka-triko-lacivert-16",
+    "name": "V Yaka Triko",
+    "description": "V Yaka Triko, lacivert renkte, Twist Up koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "triko-kazak",
+    "brandSlug": "twist-up",
+    "price": 1439.99,
+    "oldPrice": null,
+    "color": "#2b3655",
+    "colorName": "Lacivert",
+    "gallery": [
+      "#2b3655",
+      "#1d2847",
+      "#374261"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "rating": 4,
+    "reviewCount": 291,
+    "isNew": false,
+    "campaignSlugs": []
+  },
+  {
+    "id": 17,
+    "slug": "kisa-triko-bolero-kirmizi-17",
+    "name": "Kısa Triko Bolero",
+    "description": "Kısa Triko Bolero, kırmızı renkte, Mira & Co koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "triko-kazak",
+    "brandSlug": "mira-co",
+    "price": 1119.99,
+    "oldPrice": null,
+    "color": "#b3202f",
+    "colorName": "Kırmızı",
+    "gallery": [
+      "#b3202f",
+      "#a51221",
+      "#bf2c3b"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "rating": 4.5,
+    "reviewCount": 397,
+    "isNew": false,
+    "campaignSlugs": []
+  },
+  {
+    "id": 18,
+    "slug": "desenli-triko-kazak-siyah-18",
+    "name": "Desenli Triko Kazak",
+    "description": "Desenli Triko Kazak, siyah renkte, Twist Studio koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "triko-kazak",
+    "brandSlug": "twist-studio",
+    "price": 1779.99,
+    "oldPrice": null,
+    "color": "#2a2a2a",
+    "colorName": "Siyah",
+    "gallery": [
+      "#2a2a2a",
+      "#1c1c1c",
+      "#363636"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "rating": 3.9,
+    "reviewCount": 40,
+    "isNew": false,
+    "campaignSlugs": []
+  },
+  {
+    "id": 19,
+    "slug": "oversize-triko-kazak-bordo-19",
+    "name": "Oversize Triko Kazak",
+    "description": "Oversize Triko Kazak, bordo renkte, Twist Basic koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "triko-kazak",
+    "brandSlug": "twist-basic",
+    "price": 1569.99,
+    "oldPrice": null,
+    "color": "#7d2e3c",
+    "colorName": "Bordo",
+    "gallery": [
+      "#7d2e3c",
+      "#6f202e",
+      "#893a48"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "rating": 4.9,
+    "reviewCount": 37,
+    "isNew": false,
+    "campaignSlugs": []
+  },
+  {
+    "id": 20,
+    "slug": "fitilli-triko-hirka-tas-20",
+    "name": "Fitilli Triko Hırka",
+    "description": "Fitilli Triko Hırka, taş renkte, Nora Atelier koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "triko-kazak",
+    "brandSlug": "nora-atelier",
+    "price": 1319.99,
+    "oldPrice": null,
+    "color": "#b8b0a6",
+    "colorName": "Taş",
+    "gallery": [
+      "#b8b0a6",
+      "#aaa298",
+      "#c4bcb2"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "rating": 5,
+    "reviewCount": 71,
+    "isNew": true,
+    "campaignSlugs": [
+      "yeni-sezon"
+    ]
+  },
+  {
+    "id": 21,
+    "slug": "bogazli-kazak-mavi-21",
+    "name": "Boğazlı Kazak",
+    "description": "Boğazlı Kazak, mavi renkte, Twist Denim koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "triko-kazak",
+    "brandSlug": "twist-denim",
+    "price": 1579.99,
+    "oldPrice": null,
+    "color": "#9fb0c0",
+    "colorName": "Mavi",
+    "gallery": [
+      "#9fb0c0",
+      "#91a2b2",
+      "#abbccc"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "rating": 4.1,
+    "reviewCount": 65,
+    "isNew": true,
+    "campaignSlugs": [
+      "yeni-sezon"
+    ]
+  },
+  {
+    "id": 22,
+    "slug": "v-yaka-triko-ekru-22",
+    "name": "V Yaka Triko",
+    "description": "V Yaka Triko, ekru renkte, Lume koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "triko-kazak",
+    "brandSlug": "lume",
+    "price": 1519.99,
+    "oldPrice": null,
+    "color": "#e9e1d3",
+    "colorName": "Ekru",
+    "gallery": [
+      "#e9e1d3",
+      "#dbd3c5",
+      "#f5eddf"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "rating": 4.4,
+    "reviewCount": 354,
+    "isNew": true,
+    "campaignSlugs": [
+      "yeni-sezon"
+    ]
+  },
+  {
+    "id": 23,
+    "slug": "kisa-triko-bolero-antrasit-23",
+    "name": "Kısa Triko Bolero",
+    "description": "Kısa Triko Bolero, antrasit renkte, Twist Active koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "triko-kazak",
+    "brandSlug": "twist-active",
+    "price": 1159.99,
+    "oldPrice": null,
+    "color": "#4a4a4f",
+    "colorName": "Antrasit",
+    "gallery": [
+      "#4a4a4f",
+      "#3c3c41",
+      "#56565b"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "rating": 3.7,
+    "reviewCount": 345,
+    "isNew": false,
+    "campaignSlugs": []
+  },
+  {
+    "id": 24,
+    "slug": "desenli-triko-kazak-pudra-24",
+    "name": "Desenli Triko Kazak",
+    "description": "Desenli Triko Kazak, pudra renkte, Twist Up koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "triko-kazak",
+    "brandSlug": "twist-up",
+    "price": 1209.99,
+    "oldPrice": 1659.99,
+    "color": "#e8d5cf",
+    "colorName": "Pudra",
+    "gallery": [
+      "#e8d5cf",
+      "#dac7c1",
+      "#f4e1db"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "rating": 4.8,
+    "reviewCount": 363,
+    "isNew": false,
+    "campaignSlugs": [
+      "sweet-november",
+      "sezon-sonu"
+    ]
+  },
+  {
+    "id": 25,
+    "slug": "yuksek-bel-mini-etek-lacivert-25",
+    "name": "Yüksek Bel Mini Etek",
+    "description": "Yüksek Bel Mini Etek, lacivert renkte, Lume koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "etek",
+    "brandSlug": "lume",
+    "price": 789.99,
+    "oldPrice": null,
+    "color": "#2b3655",
+    "colorName": "Lacivert",
+    "gallery": [
+      "#2b3655",
+      "#1d2847",
+      "#374261"
+    ],
+    "sizes": [
+      "34",
+      "36",
+      "38",
+      "40",
+      "42",
+      "44"
+    ],
+    "rating": 3.8,
+    "reviewCount": 18,
+    "isNew": false,
+    "campaignSlugs": []
+  },
+  {
+    "id": 26,
+    "slug": "pileli-midi-etek-kirmizi-26",
+    "name": "Pileli Midi Etek",
+    "description": "Pileli Midi Etek, kırmızı renkte, Twist Active koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "etek",
+    "brandSlug": "twist-active",
+    "price": 1229.99,
+    "oldPrice": null,
+    "color": "#b3202f",
+    "colorName": "Kırmızı",
+    "gallery": [
+      "#b3202f",
+      "#a51221",
+      "#bf2c3b"
+    ],
+    "sizes": [
+      "34",
+      "36",
+      "38",
+      "40",
+      "42",
+      "44"
+    ],
+    "rating": 3.9,
+    "reviewCount": 134,
+    "isNew": true,
+    "campaignSlugs": [
+      "yeni-sezon"
+    ]
+  },
+  {
+    "id": 27,
+    "slug": "saten-maxi-etek-siyah-27",
+    "name": "Saten Maxi Etek",
+    "description": "Saten Maxi Etek, siyah renkte, Twist Up koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "etek",
+    "brandSlug": "twist-up",
+    "price": 629.99,
+    "oldPrice": 909.99,
+    "color": "#2a2a2a",
+    "colorName": "Siyah",
+    "gallery": [
+      "#2a2a2a",
+      "#1c1c1c",
+      "#363636"
+    ],
+    "sizes": [
+      "34",
+      "36",
+      "38",
+      "40",
+      "42",
+      "44"
+    ],
+    "rating": 5,
+    "reviewCount": 65,
+    "isNew": false,
+    "campaignSlugs": [
+      "sweet-november",
+      "sezon-sonu"
+    ]
+  },
+  {
+    "id": 28,
+    "slug": "kalem-etek-bordo-28",
+    "name": "Kalem Etek",
+    "description": "Kalem Etek, bordo renkte, Mira & Co koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "etek",
+    "brandSlug": "mira-co",
+    "price": 749.99,
+    "oldPrice": null,
+    "color": "#7d2e3c",
+    "colorName": "Bordo",
+    "gallery": [
+      "#7d2e3c",
+      "#6f202e",
+      "#893a48"
+    ],
+    "sizes": [
+      "34",
+      "36",
+      "38",
+      "40",
+      "42",
+      "44"
+    ],
+    "rating": 4.1,
+    "reviewCount": 173,
+    "isNew": true,
+    "campaignSlugs": [
+      "yeni-sezon"
+    ]
+  },
+  {
+    "id": 29,
+    "slug": "deri-gorunumlu-etek-tas-29",
+    "name": "Deri Görünümlü Etek",
+    "description": "Deri Görünümlü Etek, taş renkte, Twist Studio koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "etek",
+    "brandSlug": "twist-studio",
+    "price": 979.99,
+    "oldPrice": null,
+    "color": "#b8b0a6",
+    "colorName": "Taş",
+    "gallery": [
+      "#b8b0a6",
+      "#aaa298",
+      "#c4bcb2"
+    ],
+    "sizes": [
+      "34",
+      "36",
+      "38",
+      "40",
+      "42",
+      "44"
+    ],
+    "rating": 4,
+    "reviewCount": 358,
+    "isNew": false,
+    "campaignSlugs": []
+  },
+  {
+    "id": 30,
+    "slug": "klos-etek-mavi-30",
+    "name": "Kloş Etek",
+    "description": "Kloş Etek, mavi renkte, Twist Basic koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "etek",
+    "brandSlug": "twist-basic",
+    "price": 889.99,
+    "oldPrice": null,
+    "color": "#9fb0c0",
+    "colorName": "Mavi",
+    "gallery": [
+      "#9fb0c0",
+      "#91a2b2",
+      "#abbccc"
+    ],
+    "sizes": [
+      "34",
+      "36",
+      "38",
+      "40",
+      "42",
+      "44"
+    ],
+    "rating": 4.3,
+    "reviewCount": 235,
+    "isNew": false,
+    "campaignSlugs": []
+  },
+  {
+    "id": 31,
+    "slug": "yuksek-bel-mini-etek-ekru-31",
+    "name": "Yüksek Bel Mini Etek",
+    "description": "Yüksek Bel Mini Etek, ekru renkte, Nora Atelier koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "etek",
+    "brandSlug": "nora-atelier",
+    "price": 809.99,
+    "oldPrice": null,
+    "color": "#e9e1d3",
+    "colorName": "Ekru",
+    "gallery": [
+      "#e9e1d3",
+      "#dbd3c5",
+      "#f5eddf"
+    ],
+    "sizes": [
+      "34",
+      "36",
+      "38",
+      "40",
+      "42",
+      "44"
+    ],
+    "rating": 4,
+    "reviewCount": 267,
+    "isNew": true,
+    "campaignSlugs": [
+      "yeni-sezon"
+    ]
+  },
+  {
+    "id": 32,
+    "slug": "pileli-midi-etek-antrasit-32",
+    "name": "Pileli Midi Etek",
+    "description": "Pileli Midi Etek, antrasit renkte, Twist Denim koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "etek",
+    "brandSlug": "twist-denim",
+    "price": 799.99,
+    "oldPrice": 1089.99,
+    "color": "#4a4a4f",
+    "colorName": "Antrasit",
+    "gallery": [
+      "#4a4a4f",
+      "#3c3c41",
+      "#56565b"
+    ],
+    "sizes": [
+      "34",
+      "36",
+      "38",
+      "40",
+      "42",
+      "44"
+    ],
+    "rating": 3.7,
+    "reviewCount": 125,
+    "isNew": true,
+    "campaignSlugs": [
+      "sweet-november",
+      "yeni-sezon",
+      "sezon-sonu"
+    ]
+  },
+  {
+    "id": 33,
+    "slug": "saten-maxi-etek-pudra-33",
+    "name": "Saten Maxi Etek",
+    "description": "Saten Maxi Etek, pudra renkte, Lume koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "etek",
+    "brandSlug": "lume",
+    "price": 639.99,
+    "oldPrice": null,
+    "color": "#e8d5cf",
+    "colorName": "Pudra",
+    "gallery": [
+      "#e8d5cf",
+      "#dac7c1",
+      "#f4e1db"
+    ],
+    "sizes": [
+      "34",
+      "36",
+      "38",
+      "40",
+      "42",
+      "44"
+    ],
+    "rating": 4.2,
+    "reviewCount": 151,
+    "isNew": true,
+    "campaignSlugs": [
+      "yeni-sezon"
+    ]
+  },
+  {
+    "id": 34,
+    "slug": "kalem-etek-kahve-34",
+    "name": "Kalem Etek",
+    "description": "Kalem Etek, kahve renkte, Twist Active koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "etek",
+    "brandSlug": "twist-active",
+    "price": 1239.99,
+    "oldPrice": null,
+    "color": "#6b5d52",
+    "colorName": "Kahve",
+    "gallery": [
+      "#6b5d52",
+      "#5d4f44",
+      "#77695e"
+    ],
+    "sizes": [
+      "34",
+      "36",
+      "38",
+      "40",
+      "42",
+      "44"
+    ],
+    "rating": 4.2,
+    "reviewCount": 61,
+    "isNew": false,
+    "campaignSlugs": []
+  },
+  {
+    "id": 35,
+    "slug": "deri-gorunumlu-etek-yesil-35",
+    "name": "Deri Görünümlü Etek",
+    "description": "Deri Görünümlü Etek, yeşil renkte, Twist Up koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "etek",
+    "brandSlug": "twist-up",
+    "price": 1379.99,
+    "oldPrice": null,
+    "color": "#6f8a75",
+    "colorName": "Yeşil",
+    "gallery": [
+      "#6f8a75",
+      "#617c67",
+      "#7b9681"
+    ],
+    "sizes": [
+      "34",
+      "36",
+      "38",
+      "40",
+      "42",
+      "44"
+    ],
+    "rating": 4.8,
+    "reviewCount": 180,
+    "isNew": false,
+    "campaignSlugs": []
+  },
+  {
+    "id": 36,
+    "slug": "klos-etek-bej-36",
+    "name": "Kloş Etek",
+    "description": "Kloş Etek, bej renkte, Mira & Co koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "etek",
+    "brandSlug": "mira-co",
+    "price": 729.99,
+    "oldPrice": null,
+    "color": "#d9cfc4",
+    "colorName": "Bej",
+    "gallery": [
+      "#d9cfc4",
+      "#cbc1b6",
+      "#e5dbd0"
+    ],
+    "sizes": [
+      "34",
+      "36",
+      "38",
+      "40",
+      "42",
+      "44"
+    ],
+    "rating": 3.8,
+    "reviewCount": 155,
+    "isNew": false,
+    "campaignSlugs": []
+  },
+  {
+    "id": 37,
+    "slug": "genis-paca-pantolon-bordo-37",
+    "name": "Geniş Paça Pantolon",
+    "description": "Geniş Paça Pantolon, bordo renkte, Twist Active koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "pantolon",
+    "brandSlug": "twist-active",
+    "price": 1339.99,
+    "oldPrice": null,
+    "color": "#7d2e3c",
+    "colorName": "Bordo",
+    "gallery": [
+      "#7d2e3c",
+      "#6f202e",
+      "#893a48"
+    ],
+    "sizes": [
+      "34",
+      "36",
+      "38",
+      "40",
+      "42",
+      "44"
+    ],
+    "rating": 4.8,
+    "reviewCount": 337,
+    "isNew": false,
+    "campaignSlugs": []
+  },
+  {
+    "id": 38,
+    "slug": "kumas-pantolon-tas-38",
+    "name": "Kumaş Pantolon",
+    "description": "Kumaş Pantolon, taş renkte, Twist Up koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "pantolon",
+    "brandSlug": "twist-up",
+    "price": 1539.99,
+    "oldPrice": 1799.99,
+    "color": "#b8b0a6",
+    "colorName": "Taş",
+    "gallery": [
+      "#b8b0a6",
+      "#aaa298",
+      "#c4bcb2"
+    ],
+    "sizes": [
+      "34",
+      "36",
+      "38",
+      "40",
+      "42",
+      "44"
+    ],
+    "rating": 4.3,
+    "reviewCount": 270,
+    "isNew": true,
+    "campaignSlugs": [
+      "sweet-november",
+      "yeni-sezon"
+    ]
+  },
+  {
+    "id": 39,
+    "slug": "cepli-kargo-pantolon-mavi-39",
+    "name": "Cepli Kargo Pantolon",
+    "description": "Cepli Kargo Pantolon, mavi renkte, Mira & Co koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "pantolon",
+    "brandSlug": "mira-co",
+    "price": 1559.99,
+    "oldPrice": null,
+    "color": "#9fb0c0",
+    "colorName": "Mavi",
+    "gallery": [
+      "#9fb0c0",
+      "#91a2b2",
+      "#abbccc"
+    ],
+    "sizes": [
+      "34",
+      "36",
+      "38",
+      "40",
+      "42",
+      "44"
+    ],
+    "rating": 4.4,
+    "reviewCount": 334,
+    "isNew": false,
+    "campaignSlugs": []
+  },
+  {
+    "id": 40,
+    "slug": "yuksek-bel-pantolon-ekru-40",
+    "name": "Yüksek Bel Pantolon",
+    "description": "Yüksek Bel Pantolon, ekru renkte, Twist Studio koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "pantolon",
+    "brandSlug": "twist-studio",
+    "price": 1649.99,
+    "oldPrice": null,
+    "color": "#e9e1d3",
+    "colorName": "Ekru",
+    "gallery": [
+      "#e9e1d3",
+      "#dbd3c5",
+      "#f5eddf"
+    ],
+    "sizes": [
+      "34",
+      "36",
+      "38",
+      "40",
+      "42",
+      "44"
+    ],
+    "rating": 4.2,
+    "reviewCount": 351,
+    "isNew": false,
+    "campaignSlugs": []
+  },
+  {
+    "id": 41,
+    "slug": "pileli-pantolon-antrasit-41",
+    "name": "Pileli Pantolon",
+    "description": "Pileli Pantolon, antrasit renkte, Twist Basic koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "pantolon",
+    "brandSlug": "twist-basic",
+    "price": 1479.99,
+    "oldPrice": null,
+    "color": "#4a4a4f",
+    "colorName": "Antrasit",
+    "gallery": [
+      "#4a4a4f",
+      "#3c3c41",
+      "#56565b"
+    ],
+    "sizes": [
+      "34",
+      "36",
+      "38",
+      "40",
+      "42",
+      "44"
+    ],
+    "rating": 4.4,
+    "reviewCount": 131,
+    "isNew": false,
+    "campaignSlugs": []
+  },
+  {
+    "id": 42,
+    "slug": "jogger-pantolon-pudra-42",
+    "name": "Jogger Pantolon",
+    "description": "Jogger Pantolon, pudra renkte, Nora Atelier koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "pantolon",
+    "brandSlug": "nora-atelier",
+    "price": 1639.99,
+    "oldPrice": 2069.99,
+    "color": "#e8d5cf",
+    "colorName": "Pudra",
+    "gallery": [
+      "#e8d5cf",
+      "#dac7c1",
+      "#f4e1db"
+    ],
+    "sizes": [
+      "34",
+      "36",
+      "38",
+      "40",
+      "42",
+      "44"
+    ],
+    "rating": 3.6,
+    "reviewCount": 259,
+    "isNew": true,
+    "campaignSlugs": [
+      "sweet-november",
+      "yeni-sezon"
+    ]
+  },
+  {
+    "id": 43,
+    "slug": "genis-paca-pantolon-kahve-43",
+    "name": "Geniş Paça Pantolon",
+    "description": "Geniş Paça Pantolon, kahve renkte, Twist Denim koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "pantolon",
+    "brandSlug": "twist-denim",
+    "price": 1529.99,
+    "oldPrice": null,
+    "color": "#6b5d52",
+    "colorName": "Kahve",
+    "gallery": [
+      "#6b5d52",
+      "#5d4f44",
+      "#77695e"
+    ],
+    "sizes": [
+      "34",
+      "36",
+      "38",
+      "40",
+      "42",
+      "44"
+    ],
+    "rating": 4.2,
+    "reviewCount": 282,
+    "isNew": false,
+    "campaignSlugs": []
+  },
+  {
+    "id": 44,
+    "slug": "kumas-pantolon-yesil-44",
+    "name": "Kumaş Pantolon",
+    "description": "Kumaş Pantolon, yeşil renkte, Lume koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "pantolon",
+    "brandSlug": "lume",
+    "price": 939.99,
+    "oldPrice": 1119.99,
+    "color": "#6f8a75",
+    "colorName": "Yeşil",
+    "gallery": [
+      "#6f8a75",
+      "#617c67",
+      "#7b9681"
+    ],
+    "sizes": [
+      "34",
+      "36",
+      "38",
+      "40",
+      "42",
+      "44"
+    ],
+    "rating": 3.9,
+    "reviewCount": 176,
+    "isNew": true,
+    "campaignSlugs": [
+      "sweet-november",
+      "yeni-sezon"
+    ]
+  },
+  {
+    "id": 45,
+    "slug": "cepli-kargo-pantolon-bej-45",
+    "name": "Cepli Kargo Pantolon",
+    "description": "Cepli Kargo Pantolon, bej renkte, Twist Active koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "pantolon",
+    "brandSlug": "twist-active",
+    "price": 1369.99,
+    "oldPrice": null,
+    "color": "#d9cfc4",
+    "colorName": "Bej",
+    "gallery": [
+      "#d9cfc4",
+      "#cbc1b6",
+      "#e5dbd0"
+    ],
+    "sizes": [
+      "34",
+      "36",
+      "38",
+      "40",
+      "42",
+      "44"
+    ],
+    "rating": 4.7,
+    "reviewCount": 78,
+    "isNew": false,
+    "campaignSlugs": []
+  },
+  {
+    "id": 46,
+    "slug": "yuksek-bel-pantolon-lacivert-46",
+    "name": "Yüksek Bel Pantolon",
+    "description": "Yüksek Bel Pantolon, lacivert renkte, Twist Up koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "pantolon",
+    "brandSlug": "twist-up",
+    "price": 1469.99,
+    "oldPrice": null,
+    "color": "#2b3655",
+    "colorName": "Lacivert",
+    "gallery": [
+      "#2b3655",
+      "#1d2847",
+      "#374261"
+    ],
+    "sizes": [
+      "34",
+      "36",
+      "38",
+      "40",
+      "42",
+      "44"
+    ],
+    "rating": 4.2,
+    "reviewCount": 183,
+    "isNew": false,
+    "campaignSlugs": []
+  },
+  {
+    "id": 47,
+    "slug": "pileli-pantolon-kirmizi-47",
+    "name": "Pileli Pantolon",
+    "description": "Pileli Pantolon, kırmızı renkte, Mira & Co koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "pantolon",
+    "brandSlug": "mira-co",
+    "price": 1219.99,
+    "oldPrice": null,
+    "color": "#b3202f",
+    "colorName": "Kırmızı",
+    "gallery": [
+      "#b3202f",
+      "#a51221",
+      "#bf2c3b"
+    ],
+    "sizes": [
+      "34",
+      "36",
+      "38",
+      "40",
+      "42",
+      "44"
+    ],
+    "rating": 3.7,
+    "reviewCount": 201,
+    "isNew": true,
+    "campaignSlugs": [
+      "yeni-sezon"
+    ]
+  },
+  {
+    "id": 48,
+    "slug": "jogger-pantolon-siyah-48",
+    "name": "Jogger Pantolon",
+    "description": "Jogger Pantolon, siyah renkte, Twist Studio koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "pantolon",
+    "brandSlug": "twist-studio",
+    "price": 1069.99,
+    "oldPrice": null,
+    "color": "#2a2a2a",
+    "colorName": "Siyah",
+    "gallery": [
+      "#2a2a2a",
+      "#1c1c1c",
+      "#363636"
+    ],
+    "sizes": [
+      "34",
+      "36",
+      "38",
+      "40",
+      "42",
+      "44"
+    ],
+    "rating": 4.5,
+    "reviewCount": 174,
+    "isNew": false,
+    "campaignSlugs": []
+  },
+  {
+    "id": 49,
+    "slug": "genis-paca-jean-ekru-49",
+    "name": "Geniş Paça Jean",
+    "description": "Geniş Paça Jean, ekru renkte, Twist Up koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "jean",
+    "brandSlug": "twist-up",
+    "price": 1049.99,
+    "oldPrice": 1249.99,
+    "color": "#e9e1d3",
+    "colorName": "Ekru",
+    "gallery": [
+      "#e9e1d3",
+      "#dbd3c5",
+      "#f5eddf"
+    ],
+    "sizes": [
+      "34",
+      "36",
+      "38",
+      "40",
+      "42",
+      "44"
+    ],
+    "rating": 3.6,
+    "reviewCount": 348,
+    "isNew": false,
+    "campaignSlugs": [
+      "sweet-november",
+      "denim-gunleri"
+    ]
+  },
+  {
+    "id": 50,
+    "slug": "straight-fit-jean-antrasit-50",
+    "name": "Straight Fit Jean",
+    "description": "Straight Fit Jean, antrasit renkte, Mira & Co koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "jean",
+    "brandSlug": "mira-co",
+    "price": 1369.99,
+    "oldPrice": null,
+    "color": "#4a4a4f",
+    "colorName": "Antrasit",
+    "gallery": [
+      "#4a4a4f",
+      "#3c3c41",
+      "#56565b"
+    ],
+    "sizes": [
+      "34",
+      "36",
+      "38",
+      "40",
+      "42",
+      "44"
+    ],
+    "rating": 4.7,
+    "reviewCount": 22,
+    "isNew": true,
+    "campaignSlugs": [
+      "yeni-sezon",
+      "denim-gunleri"
+    ]
+  },
+  {
+    "id": 51,
+    "slug": "yuksek-bel-skinny-jean-pudra-51",
+    "name": "Yüksek Bel Skinny Jean",
+    "description": "Yüksek Bel Skinny Jean, pudra renkte, Twist Studio koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "jean",
+    "brandSlug": "twist-studio",
+    "price": 1309.99,
+    "oldPrice": 1779.99,
+    "color": "#e8d5cf",
+    "colorName": "Pudra",
+    "gallery": [
+      "#e8d5cf",
+      "#dac7c1",
+      "#f4e1db"
+    ],
+    "sizes": [
+      "34",
+      "36",
+      "38",
+      "40",
+      "42",
+      "44"
+    ],
+    "rating": 3.6,
+    "reviewCount": 386,
+    "isNew": false,
+    "campaignSlugs": [
+      "sweet-november",
+      "sezon-sonu",
+      "denim-gunleri"
+    ]
+  },
+  {
+    "id": 52,
+    "slug": "mom-fit-jean-kahve-52",
+    "name": "Mom Fit Jean",
+    "description": "Mom Fit Jean, kahve renkte, Twist Basic koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "jean",
+    "brandSlug": "twist-basic",
+    "price": 1719.99,
+    "oldPrice": null,
+    "color": "#6b5d52",
+    "colorName": "Kahve",
+    "gallery": [
+      "#6b5d52",
+      "#5d4f44",
+      "#77695e"
+    ],
+    "sizes": [
+      "34",
+      "36",
+      "38",
+      "40",
+      "42",
+      "44"
+    ],
+    "rating": 4.3,
+    "reviewCount": 321,
+    "isNew": false,
+    "campaignSlugs": [
+      "denim-gunleri"
+    ]
+  },
+  {
+    "id": 53,
+    "slug": "wide-leg-jean-yesil-53",
+    "name": "Wide Leg Jean",
+    "description": "Wide Leg Jean, yeşil renkte, Nora Atelier koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "jean",
+    "brandSlug": "nora-atelier",
+    "price": 1479.99,
+    "oldPrice": 1739.99,
+    "color": "#6f8a75",
+    "colorName": "Yeşil",
+    "gallery": [
+      "#6f8a75",
+      "#617c67",
+      "#7b9681"
+    ],
+    "sizes": [
+      "34",
+      "36",
+      "38",
+      "40",
+      "42",
+      "44"
+    ],
+    "rating": 3.6,
+    "reviewCount": 105,
+    "isNew": true,
+    "campaignSlugs": [
+      "sweet-november",
+      "yeni-sezon",
+      "denim-gunleri"
+    ]
+  },
+  {
+    "id": 54,
+    "slug": "bootcut-jean-bej-54",
+    "name": "Bootcut Jean",
+    "description": "Bootcut Jean, bej renkte, Twist Denim koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "jean",
+    "brandSlug": "twist-denim",
+    "price": 1639.99,
+    "oldPrice": null,
+    "color": "#d9cfc4",
+    "colorName": "Bej",
+    "gallery": [
+      "#d9cfc4",
+      "#cbc1b6",
+      "#e5dbd0"
+    ],
+    "sizes": [
+      "34",
+      "36",
+      "38",
+      "40",
+      "42",
+      "44"
+    ],
+    "rating": 5,
+    "reviewCount": 8,
+    "isNew": false,
+    "campaignSlugs": [
+      "denim-gunleri"
+    ]
+  },
+  {
+    "id": 55,
+    "slug": "genis-paca-jean-lacivert-55",
+    "name": "Geniş Paça Jean",
+    "description": "Geniş Paça Jean, lacivert renkte, Lume koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "jean",
+    "brandSlug": "lume",
+    "price": 1339.99,
+    "oldPrice": null,
+    "color": "#2b3655",
+    "colorName": "Lacivert",
+    "gallery": [
+      "#2b3655",
+      "#1d2847",
+      "#374261"
+    ],
+    "sizes": [
+      "34",
+      "36",
+      "38",
+      "40",
+      "42",
+      "44"
+    ],
+    "rating": 4.7,
+    "reviewCount": 214,
+    "isNew": true,
+    "campaignSlugs": [
+      "yeni-sezon",
+      "denim-gunleri"
+    ]
+  },
+  {
+    "id": 56,
+    "slug": "straight-fit-jean-kirmizi-56",
+    "name": "Straight Fit Jean",
+    "description": "Straight Fit Jean, kırmızı renkte, Twist Active koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "jean",
+    "brandSlug": "twist-active",
+    "price": 1119.99,
+    "oldPrice": null,
+    "color": "#b3202f",
+    "colorName": "Kırmızı",
+    "gallery": [
+      "#b3202f",
+      "#a51221",
+      "#bf2c3b"
+    ],
+    "sizes": [
+      "34",
+      "36",
+      "38",
+      "40",
+      "42",
+      "44"
+    ],
+    "rating": 3.9,
+    "reviewCount": 207,
+    "isNew": false,
+    "campaignSlugs": [
+      "denim-gunleri"
+    ]
+  },
+  {
+    "id": 57,
+    "slug": "yuksek-bel-skinny-jean-siyah-57",
+    "name": "Yüksek Bel Skinny Jean",
+    "description": "Yüksek Bel Skinny Jean, siyah renkte, Twist Up koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "jean",
+    "brandSlug": "twist-up",
+    "price": 1849.99,
+    "oldPrice": null,
+    "color": "#2a2a2a",
+    "colorName": "Siyah",
+    "gallery": [
+      "#2a2a2a",
+      "#1c1c1c",
+      "#363636"
+    ],
+    "sizes": [
+      "34",
+      "36",
+      "38",
+      "40",
+      "42",
+      "44"
+    ],
+    "rating": 4.4,
+    "reviewCount": 323,
+    "isNew": false,
+    "campaignSlugs": [
+      "denim-gunleri"
+    ]
+  },
+  {
+    "id": 58,
+    "slug": "mom-fit-jean-bordo-58",
+    "name": "Mom Fit Jean",
+    "description": "Mom Fit Jean, bordo renkte, Mira & Co koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "jean",
+    "brandSlug": "mira-co",
+    "price": 1239.99,
+    "oldPrice": null,
+    "color": "#7d2e3c",
+    "colorName": "Bordo",
+    "gallery": [
+      "#7d2e3c",
+      "#6f202e",
+      "#893a48"
+    ],
+    "sizes": [
+      "34",
+      "36",
+      "38",
+      "40",
+      "42",
+      "44"
+    ],
+    "rating": 4.3,
+    "reviewCount": 274,
+    "isNew": false,
+    "campaignSlugs": [
+      "denim-gunleri"
+    ]
+  },
+  {
+    "id": 59,
+    "slug": "wide-leg-jean-tas-59",
+    "name": "Wide Leg Jean",
+    "description": "Wide Leg Jean, taş renkte, Twist Studio koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "jean",
+    "brandSlug": "twist-studio",
+    "price": 1509.99,
+    "oldPrice": null,
+    "color": "#b8b0a6",
+    "colorName": "Taş",
+    "gallery": [
+      "#b8b0a6",
+      "#aaa298",
+      "#c4bcb2"
+    ],
+    "sizes": [
+      "34",
+      "36",
+      "38",
+      "40",
+      "42",
+      "44"
+    ],
+    "rating": 5,
+    "reviewCount": 306,
+    "isNew": false,
+    "campaignSlugs": [
+      "denim-gunleri"
+    ]
+  },
+  {
+    "id": 60,
+    "slug": "bootcut-jean-mavi-60",
+    "name": "Bootcut Jean",
+    "description": "Bootcut Jean, mavi renkte, Twist Basic koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "jean",
+    "brandSlug": "twist-basic",
+    "price": 1239.99,
+    "oldPrice": null,
+    "color": "#9fb0c0",
+    "colorName": "Mavi",
+    "gallery": [
+      "#9fb0c0",
+      "#91a2b2",
+      "#abbccc"
+    ],
+    "sizes": [
+      "34",
+      "36",
+      "38",
+      "40",
+      "42",
+      "44"
+    ],
+    "rating": 4.8,
+    "reviewCount": 154,
+    "isNew": false,
+    "campaignSlugs": [
+      "denim-gunleri"
+    ]
+  },
+  {
+    "id": 61,
+    "slug": "deri-gorunumlu-ceket-kahve-61",
+    "name": "Deri Görünümlü Ceket",
+    "description": "Deri Görünümlü Ceket, kahve renkte, Mira & Co koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "ceket",
+    "brandSlug": "mira-co",
+    "price": 3249.99,
+    "oldPrice": null,
+    "color": "#6b5d52",
+    "colorName": "Kahve",
+    "gallery": [
+      "#6b5d52",
+      "#5d4f44",
+      "#77695e"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "rating": 4.1,
+    "reviewCount": 135,
+    "isNew": false,
+    "campaignSlugs": []
+  },
+  {
+    "id": 62,
+    "slug": "blazer-ceket-yesil-62",
+    "name": "Blazer Ceket",
+    "description": "Blazer Ceket, yeşil renkte, Twist Studio koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "ceket",
+    "brandSlug": "twist-studio",
+    "price": 2559.99,
+    "oldPrice": null,
+    "color": "#6f8a75",
+    "colorName": "Yeşil",
+    "gallery": [
+      "#6f8a75",
+      "#617c67",
+      "#7b9681"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "rating": 4.8,
+    "reviewCount": 276,
+    "isNew": false,
+    "campaignSlugs": []
+  },
+  {
+    "id": 63,
+    "slug": "oversize-blazer-bej-63",
+    "name": "Oversize Blazer",
+    "description": "Oversize Blazer, bej renkte, Twist Basic koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "ceket",
+    "brandSlug": "twist-basic",
+    "price": 1799.99,
+    "oldPrice": 2589.99,
+    "color": "#d9cfc4",
+    "colorName": "Bej",
+    "gallery": [
+      "#d9cfc4",
+      "#cbc1b6",
+      "#e5dbd0"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "rating": 3.9,
+    "reviewCount": 252,
+    "isNew": false,
+    "campaignSlugs": [
+      "sweet-november",
+      "sezon-sonu"
+    ]
+  },
+  {
+    "id": 64,
+    "slug": "kisa-denim-ceket-lacivert-64",
+    "name": "Kısa Denim Ceket",
+    "description": "Kısa Denim Ceket, lacivert renkte, Nora Atelier koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "ceket",
+    "brandSlug": "nora-atelier",
+    "price": 3039.99,
+    "oldPrice": null,
+    "color": "#2b3655",
+    "colorName": "Lacivert",
+    "gallery": [
+      "#2b3655",
+      "#1d2847",
+      "#374261"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "rating": 3.8,
+    "reviewCount": 338,
+    "isNew": false,
+    "campaignSlugs": []
+  },
+  {
+    "id": 65,
+    "slug": "tuvit-ceket-kirmizi-65",
+    "name": "Tüvit Ceket",
+    "description": "Tüvit Ceket, kırmızı renkte, Twist Denim koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "ceket",
+    "brandSlug": "twist-denim",
+    "price": 3299.99,
+    "oldPrice": null,
+    "color": "#b3202f",
+    "colorName": "Kırmızı",
+    "gallery": [
+      "#b3202f",
+      "#a51221",
+      "#bf2c3b"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "rating": 3.6,
+    "reviewCount": 199,
+    "isNew": false,
+    "campaignSlugs": []
+  },
+  {
+    "id": 66,
+    "slug": "bomber-ceket-siyah-66",
+    "name": "Bomber Ceket",
+    "description": "Bomber Ceket, siyah renkte, Lume koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "ceket",
+    "brandSlug": "lume",
+    "price": 3289.99,
+    "oldPrice": null,
+    "color": "#2a2a2a",
+    "colorName": "Siyah",
+    "gallery": [
+      "#2a2a2a",
+      "#1c1c1c",
+      "#363636"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "rating": 4.2,
+    "reviewCount": 246,
+    "isNew": false,
+    "campaignSlugs": []
+  },
+  {
+    "id": 67,
+    "slug": "deri-gorunumlu-ceket-bordo-67",
+    "name": "Deri Görünümlü Ceket",
+    "description": "Deri Görünümlü Ceket, bordo renkte, Twist Active koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "ceket",
+    "brandSlug": "twist-active",
+    "price": 2929.99,
+    "oldPrice": null,
+    "color": "#7d2e3c",
+    "colorName": "Bordo",
+    "gallery": [
+      "#7d2e3c",
+      "#6f202e",
+      "#893a48"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "rating": 3.8,
+    "reviewCount": 39,
+    "isNew": true,
+    "campaignSlugs": [
+      "yeni-sezon"
+    ]
+  },
+  {
+    "id": 68,
+    "slug": "blazer-ceket-tas-68",
+    "name": "Blazer Ceket",
+    "description": "Blazer Ceket, taş renkte, Twist Up koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "ceket",
+    "brandSlug": "twist-up",
+    "price": 1739.99,
+    "oldPrice": null,
+    "color": "#b8b0a6",
+    "colorName": "Taş",
+    "gallery": [
+      "#b8b0a6",
+      "#aaa298",
+      "#c4bcb2"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "rating": 4.8,
+    "reviewCount": 273,
+    "isNew": false,
+    "campaignSlugs": []
+  },
+  {
+    "id": 69,
+    "slug": "oversize-blazer-mavi-69",
+    "name": "Oversize Blazer",
+    "description": "Oversize Blazer, mavi renkte, Mira & Co koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "ceket",
+    "brandSlug": "mira-co",
+    "price": 1669.99,
+    "oldPrice": 2059.99,
+    "color": "#9fb0c0",
+    "colorName": "Mavi",
+    "gallery": [
+      "#9fb0c0",
+      "#91a2b2",
+      "#abbccc"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "rating": 3.9,
+    "reviewCount": 342,
+    "isNew": false,
+    "campaignSlugs": [
+      "sweet-november"
+    ]
+  },
+  {
+    "id": 70,
+    "slug": "kisa-denim-ceket-ekru-70",
+    "name": "Kısa Denim Ceket",
+    "description": "Kısa Denim Ceket, ekru renkte, Twist Studio koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "ceket",
+    "brandSlug": "twist-studio",
+    "price": 2749.99,
+    "oldPrice": null,
+    "color": "#e9e1d3",
+    "colorName": "Ekru",
+    "gallery": [
+      "#e9e1d3",
+      "#dbd3c5",
+      "#f5eddf"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "rating": 4,
+    "reviewCount": 39,
+    "isNew": false,
+    "campaignSlugs": []
+  },
+  {
+    "id": 71,
+    "slug": "tuvit-ceket-antrasit-71",
+    "name": "Tüvit Ceket",
+    "description": "Tüvit Ceket, antrasit renkte, Twist Basic koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "ceket",
+    "brandSlug": "twist-basic",
+    "price": 2749.99,
+    "oldPrice": 3559.99,
+    "color": "#4a4a4f",
+    "colorName": "Antrasit",
+    "gallery": [
+      "#4a4a4f",
+      "#3c3c41",
+      "#56565b"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "rating": 3.9,
+    "reviewCount": 288,
+    "isNew": true,
+    "campaignSlugs": [
+      "sweet-november",
+      "yeni-sezon"
+    ]
+  },
+  {
+    "id": 72,
+    "slug": "bomber-ceket-pudra-72",
+    "name": "Bomber Ceket",
+    "description": "Bomber Ceket, pudra renkte, Nora Atelier koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "ceket",
+    "brandSlug": "nora-atelier",
+    "price": 2539.99,
+    "oldPrice": null,
+    "color": "#e8d5cf",
+    "colorName": "Pudra",
+    "gallery": [
+      "#e8d5cf",
+      "#dac7c1",
+      "#f4e1db"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "rating": 3.7,
+    "reviewCount": 312,
+    "isNew": false,
+    "campaignSlugs": []
+  },
+  {
+    "id": 73,
+    "slug": "kapusonlu-sisme-mont-lacivert-73",
+    "name": "Kapüşonlu Şişme Mont",
+    "description": "Kapüşonlu Şişme Mont, lacivert renkte, Twist Studio koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "dis-giyim",
+    "brandSlug": "twist-studio",
+    "price": 4069.99,
+    "oldPrice": null,
+    "color": "#2b3655",
+    "colorName": "Lacivert",
+    "gallery": [
+      "#2b3655",
+      "#1d2847",
+      "#374261"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "rating": 3.6,
+    "reviewCount": 13,
+    "isNew": true,
+    "campaignSlugs": [
+      "yeni-sezon"
+    ]
+  },
+  {
+    "id": 74,
+    "slug": "kemer-detayli-trenckot-kirmizi-74",
+    "name": "Kemer Detaylı Trençkot",
+    "description": "Kemer Detaylı Trençkot, kırmızı renkte, Twist Basic koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "dis-giyim",
+    "brandSlug": "twist-basic",
+    "price": 3019.99,
+    "oldPrice": 3679.99,
+    "color": "#b3202f",
+    "colorName": "Kırmızı",
+    "gallery": [
+      "#b3202f",
+      "#a51221",
+      "#bf2c3b"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "rating": 4.4,
+    "reviewCount": 336,
+    "isNew": false,
+    "campaignSlugs": [
+      "sweet-november"
+    ]
+  },
+  {
+    "id": 75,
+    "slug": "yun-karisimli-kaban-siyah-75",
+    "name": "Yün Karışımlı Kaban",
+    "description": "Yün Karışımlı Kaban, siyah renkte, Nora Atelier koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "dis-giyim",
+    "brandSlug": "nora-atelier",
+    "price": 3019.99,
+    "oldPrice": null,
+    "color": "#2a2a2a",
+    "colorName": "Siyah",
+    "gallery": [
+      "#2a2a2a",
+      "#1c1c1c",
+      "#363636"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "rating": 4.6,
+    "reviewCount": 319,
+    "isNew": true,
+    "campaignSlugs": [
+      "yeni-sezon"
+    ]
+  },
+  {
+    "id": 76,
+    "slug": "uzun-parka-bordo-76",
+    "name": "Uzun Parka",
+    "description": "Uzun Parka, bordo renkte, Twist Denim koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "dis-giyim",
+    "brandSlug": "twist-denim",
+    "price": 3129.99,
+    "oldPrice": 4339.99,
+    "color": "#7d2e3c",
+    "colorName": "Bordo",
+    "gallery": [
+      "#7d2e3c",
+      "#6f202e",
+      "#893a48"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "rating": 3.7,
+    "reviewCount": 32,
+    "isNew": false,
+    "campaignSlugs": [
+      "sweet-november",
+      "sezon-sonu"
+    ]
+  },
+  {
+    "id": 77,
+    "slug": "pelus-ceket-tas-77",
+    "name": "Peluş Ceket",
+    "description": "Peluş Ceket, taş renkte, Lume koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "dis-giyim",
+    "brandSlug": "lume",
+    "price": 4319.99,
+    "oldPrice": null,
+    "color": "#b8b0a6",
+    "colorName": "Taş",
+    "gallery": [
+      "#b8b0a6",
+      "#aaa298",
+      "#c4bcb2"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "rating": 4.7,
+    "reviewCount": 197,
+    "isNew": false,
+    "campaignSlugs": []
+  },
+  {
+    "id": 78,
+    "slug": "kapitone-yelek-mavi-78",
+    "name": "Kapitone Yelek",
+    "description": "Kapitone Yelek, mavi renkte, Twist Active koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "dis-giyim",
+    "brandSlug": "twist-active",
+    "price": 4849.99,
+    "oldPrice": 5789.99,
+    "color": "#9fb0c0",
+    "colorName": "Mavi",
+    "gallery": [
+      "#9fb0c0",
+      "#91a2b2",
+      "#abbccc"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "rating": 4.5,
+    "reviewCount": 82,
+    "isNew": false,
+    "campaignSlugs": [
+      "sweet-november"
+    ]
+  },
+  {
+    "id": 79,
+    "slug": "kapusonlu-sisme-mont-ekru-79",
+    "name": "Kapüşonlu Şişme Mont",
+    "description": "Kapüşonlu Şişme Mont, ekru renkte, Twist Up koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "dis-giyim",
+    "brandSlug": "twist-up",
+    "price": 4309.99,
+    "oldPrice": 5129.99,
+    "color": "#e9e1d3",
+    "colorName": "Ekru",
+    "gallery": [
+      "#e9e1d3",
+      "#dbd3c5",
+      "#f5eddf"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "rating": 4.4,
+    "reviewCount": 222,
+    "isNew": false,
+    "campaignSlugs": [
+      "sweet-november"
+    ]
+  },
+  {
+    "id": 80,
+    "slug": "kemer-detayli-trenckot-antrasit-80",
+    "name": "Kemer Detaylı Trençkot",
+    "description": "Kemer Detaylı Trençkot, antrasit renkte, Mira & Co koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "dis-giyim",
+    "brandSlug": "mira-co",
+    "price": 2609.99,
+    "oldPrice": null,
+    "color": "#4a4a4f",
+    "colorName": "Antrasit",
+    "gallery": [
+      "#4a4a4f",
+      "#3c3c41",
+      "#56565b"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "rating": 4.6,
+    "reviewCount": 19,
+    "isNew": false,
+    "campaignSlugs": []
+  },
+  {
+    "id": 81,
+    "slug": "yun-karisimli-kaban-pudra-81",
+    "name": "Yün Karışımlı Kaban",
+    "description": "Yün Karışımlı Kaban, pudra renkte, Twist Studio koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "dis-giyim",
+    "brandSlug": "twist-studio",
+    "price": 4869.99,
+    "oldPrice": null,
+    "color": "#e8d5cf",
+    "colorName": "Pudra",
+    "gallery": [
+      "#e8d5cf",
+      "#dac7c1",
+      "#f4e1db"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "rating": 3.6,
+    "reviewCount": 130,
+    "isNew": true,
+    "campaignSlugs": [
+      "yeni-sezon"
+    ]
+  },
+  {
+    "id": 82,
+    "slug": "uzun-parka-kahve-82",
+    "name": "Uzun Parka",
+    "description": "Uzun Parka, kahve renkte, Twist Basic koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "dis-giyim",
+    "brandSlug": "twist-basic",
+    "price": 4129.99,
+    "oldPrice": null,
+    "color": "#6b5d52",
+    "colorName": "Kahve",
+    "gallery": [
+      "#6b5d52",
+      "#5d4f44",
+      "#77695e"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "rating": 4.8,
+    "reviewCount": 182,
+    "isNew": true,
+    "campaignSlugs": [
+      "yeni-sezon"
+    ]
+  },
+  {
+    "id": 83,
+    "slug": "pelus-ceket-yesil-83",
+    "name": "Peluş Ceket",
+    "description": "Peluş Ceket, yeşil renkte, Nora Atelier koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "dis-giyim",
+    "brandSlug": "nora-atelier",
+    "price": 2549.99,
+    "oldPrice": null,
+    "color": "#6f8a75",
+    "colorName": "Yeşil",
+    "gallery": [
+      "#6f8a75",
+      "#617c67",
+      "#7b9681"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "rating": 3.8,
+    "reviewCount": 340,
+    "isNew": false,
+    "campaignSlugs": []
+  },
+  {
+    "id": 84,
+    "slug": "kapitone-yelek-bej-84",
+    "name": "Kapitone Yelek",
+    "description": "Kapitone Yelek, bej renkte, Twist Denim koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "dis-giyim",
+    "brandSlug": "twist-denim",
+    "price": 2259.99,
+    "oldPrice": 3269.99,
+    "color": "#d9cfc4",
+    "colorName": "Bej",
+    "gallery": [
+      "#d9cfc4",
+      "#cbc1b6",
+      "#e5dbd0"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "rating": 4.2,
+    "reviewCount": 203,
+    "isNew": true,
+    "campaignSlugs": [
+      "sweet-november",
+      "yeni-sezon",
+      "sezon-sonu"
+    ]
+  },
+  {
+    "id": 85,
+    "slug": "slogan-baskili-tisort-bordo-85",
+    "name": "Slogan Baskılı Tişört",
+    "description": "Slogan Baskılı Tişört, bordo renkte, Twist Basic koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "tisort",
+    "brandSlug": "twist-basic",
+    "price": 629.99,
+    "oldPrice": null,
+    "color": "#7d2e3c",
+    "colorName": "Bordo",
+    "gallery": [
+      "#7d2e3c",
+      "#6f202e",
+      "#893a48"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "rating": 3.7,
+    "reviewCount": 391,
+    "isNew": false,
+    "campaignSlugs": []
+  },
+  {
+    "id": 86,
+    "slug": "basic-tisort-tas-86",
+    "name": "Basic Tişört",
+    "description": "Basic Tişört, taş renkte, Nora Atelier koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "tisort",
+    "brandSlug": "nora-atelier",
+    "price": 719.99,
+    "oldPrice": null,
+    "color": "#b8b0a6",
+    "colorName": "Taş",
+    "gallery": [
+      "#b8b0a6",
+      "#aaa298",
+      "#c4bcb2"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "rating": 4.3,
+    "reviewCount": 304,
+    "isNew": true,
+    "campaignSlugs": [
+      "yeni-sezon"
+    ]
+  },
+  {
+    "id": 87,
+    "slug": "crop-tisort-mavi-87",
+    "name": "Crop Tişört",
+    "description": "Crop Tişört, mavi renkte, Twist Denim koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "tisort",
+    "brandSlug": "twist-denim",
+    "price": 549.99,
+    "oldPrice": null,
+    "color": "#9fb0c0",
+    "colorName": "Mavi",
+    "gallery": [
+      "#9fb0c0",
+      "#91a2b2",
+      "#abbccc"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "rating": 4.2,
+    "reviewCount": 13,
+    "isNew": true,
+    "campaignSlugs": [
+      "yeni-sezon"
+    ]
+  },
+  {
+    "id": 88,
+    "slug": "bisiklet-yaka-tisort-ekru-88",
+    "name": "Bisiklet Yaka Tişört",
+    "description": "Bisiklet Yaka Tişört, ekru renkte, Lume koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "tisort",
+    "brandSlug": "lume",
+    "price": 739.99,
+    "oldPrice": null,
+    "color": "#e9e1d3",
+    "colorName": "Ekru",
+    "gallery": [
+      "#e9e1d3",
+      "#dbd3c5",
+      "#f5eddf"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "rating": 3.9,
+    "reviewCount": 201,
+    "isNew": false,
+    "campaignSlugs": []
+  },
+  {
+    "id": 89,
+    "slug": "oversize-tisort-antrasit-89",
+    "name": "Oversize Tişört",
+    "description": "Oversize Tişört, antrasit renkte, Twist Active koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "tisort",
+    "brandSlug": "twist-active",
+    "price": 369.99,
+    "oldPrice": null,
+    "color": "#4a4a4f",
+    "colorName": "Antrasit",
+    "gallery": [
+      "#4a4a4f",
+      "#3c3c41",
+      "#56565b"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "rating": 4.9,
+    "reviewCount": 305,
+    "isNew": true,
+    "campaignSlugs": [
+      "yeni-sezon"
+    ]
+  },
+  {
+    "id": 90,
+    "slug": "cizgili-tisort-pudra-90",
+    "name": "Çizgili Tişört",
+    "description": "Çizgili Tişört, pudra renkte, Twist Up koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "tisort",
+    "brandSlug": "twist-up",
+    "price": 649.99,
+    "oldPrice": null,
+    "color": "#e8d5cf",
+    "colorName": "Pudra",
+    "gallery": [
+      "#e8d5cf",
+      "#dac7c1",
+      "#f4e1db"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "rating": 4.4,
+    "reviewCount": 219,
+    "isNew": true,
+    "campaignSlugs": [
+      "yeni-sezon"
+    ]
+  },
+  {
+    "id": 91,
+    "slug": "slogan-baskili-tisort-kahve-91",
+    "name": "Slogan Baskılı Tişört",
+    "description": "Slogan Baskılı Tişört, kahve renkte, Mira & Co koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "tisort",
+    "brandSlug": "mira-co",
+    "price": 569.99,
+    "oldPrice": null,
+    "color": "#6b5d52",
+    "colorName": "Kahve",
+    "gallery": [
+      "#6b5d52",
+      "#5d4f44",
+      "#77695e"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "rating": 4.2,
+    "reviewCount": 230,
+    "isNew": false,
+    "campaignSlugs": []
+  },
+  {
+    "id": 92,
+    "slug": "basic-tisort-yesil-92",
+    "name": "Basic Tişört",
+    "description": "Basic Tişört, yeşil renkte, Twist Studio koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "tisort",
+    "brandSlug": "twist-studio",
+    "price": 359.99,
+    "oldPrice": null,
+    "color": "#6f8a75",
+    "colorName": "Yeşil",
+    "gallery": [
+      "#6f8a75",
+      "#617c67",
+      "#7b9681"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "rating": 4.5,
+    "reviewCount": 73,
+    "isNew": true,
+    "campaignSlugs": [
+      "yeni-sezon"
+    ]
+  },
+  {
+    "id": 93,
+    "slug": "crop-tisort-bej-93",
+    "name": "Crop Tişört",
+    "description": "Crop Tişört, bej renkte, Twist Basic koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "tisort",
+    "brandSlug": "twist-basic",
+    "price": 519.99,
+    "oldPrice": null,
+    "color": "#d9cfc4",
+    "colorName": "Bej",
+    "gallery": [
+      "#d9cfc4",
+      "#cbc1b6",
+      "#e5dbd0"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "rating": 3.9,
+    "reviewCount": 247,
+    "isNew": false,
+    "campaignSlugs": []
+  },
+  {
+    "id": 94,
+    "slug": "bisiklet-yaka-tisort-lacivert-94",
+    "name": "Bisiklet Yaka Tişört",
+    "description": "Bisiklet Yaka Tişört, lacivert renkte, Nora Atelier koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "tisort",
+    "brandSlug": "nora-atelier",
+    "price": 759.99,
+    "oldPrice": null,
+    "color": "#2b3655",
+    "colorName": "Lacivert",
+    "gallery": [
+      "#2b3655",
+      "#1d2847",
+      "#374261"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "rating": 4.4,
+    "reviewCount": 197,
+    "isNew": true,
+    "campaignSlugs": [
+      "yeni-sezon"
+    ]
+  },
+  {
+    "id": 95,
+    "slug": "oversize-tisort-kirmizi-95",
+    "name": "Oversize Tişört",
+    "description": "Oversize Tişört, kırmızı renkte, Twist Denim koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "tisort",
+    "brandSlug": "twist-denim",
+    "price": 549.99,
+    "oldPrice": null,
+    "color": "#b3202f",
+    "colorName": "Kırmızı",
+    "gallery": [
+      "#b3202f",
+      "#a51221",
+      "#bf2c3b"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "rating": 3.7,
+    "reviewCount": 285,
+    "isNew": false,
+    "campaignSlugs": []
+  },
+  {
+    "id": 96,
+    "slug": "cizgili-tisort-siyah-96",
+    "name": "Çizgili Tişört",
+    "description": "Çizgili Tişört, siyah renkte, Lume koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "tisort",
+    "brandSlug": "lume",
+    "price": 619.99,
+    "oldPrice": null,
+    "color": "#2a2a2a",
+    "colorName": "Siyah",
+    "gallery": [
+      "#2a2a2a",
+      "#1c1c1c",
+      "#363636"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "rating": 4.2,
+    "reviewCount": 3,
+    "isNew": false,
+    "campaignSlugs": []
+  },
+  {
+    "id": 97,
+    "slug": "duz-renk-gomlek-ekru-97",
+    "name": "Düz Renk Gömlek",
+    "description": "Düz Renk Gömlek, ekru renkte, Nora Atelier koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "gomlek",
+    "brandSlug": "nora-atelier",
+    "price": 1239.99,
+    "oldPrice": 1619.99,
+    "color": "#e9e1d3",
+    "colorName": "Ekru",
+    "gallery": [
+      "#e9e1d3",
+      "#dbd3c5",
+      "#f5eddf"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "rating": 4.5,
+    "reviewCount": 222,
+    "isNew": false,
+    "campaignSlugs": [
+      "sweet-november"
+    ]
+  },
+  {
+    "id": 98,
+    "slug": "poplin-gomlek-antrasit-98",
+    "name": "Poplin Gömlek",
+    "description": "Poplin Gömlek, antrasit renkte, Twist Denim koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "gomlek",
+    "brandSlug": "twist-denim",
+    "price": 1029.99,
+    "oldPrice": null,
+    "color": "#4a4a4f",
+    "colorName": "Antrasit",
+    "gallery": [
+      "#4a4a4f",
+      "#3c3c41",
+      "#56565b"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "rating": 5,
+    "reviewCount": 391,
+    "isNew": false,
+    "campaignSlugs": []
+  },
+  {
+    "id": 99,
+    "slug": "oversize-gomlek-pudra-99",
+    "name": "Oversize Gömlek",
+    "description": "Oversize Gömlek, pudra renkte, Lume koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "gomlek",
+    "brandSlug": "lume",
+    "price": 1279.99,
+    "oldPrice": null,
+    "color": "#e8d5cf",
+    "colorName": "Pudra",
+    "gallery": [
+      "#e8d5cf",
+      "#dac7c1",
+      "#f4e1db"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "rating": 4.7,
+    "reviewCount": 63,
+    "isNew": false,
+    "campaignSlugs": []
+  },
+  {
+    "id": 100,
+    "slug": "saten-gomlek-kahve-100",
+    "name": "Saten Gömlek",
+    "description": "Saten Gömlek, kahve renkte, Twist Active koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "gomlek",
+    "brandSlug": "twist-active",
+    "price": 659.99,
+    "oldPrice": null,
+    "color": "#6b5d52",
+    "colorName": "Kahve",
+    "gallery": [
+      "#6b5d52",
+      "#5d4f44",
+      "#77695e"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "rating": 4.2,
+    "reviewCount": 349,
+    "isNew": true,
+    "campaignSlugs": [
+      "yeni-sezon"
+    ]
+  },
+  {
+    "id": 101,
+    "slug": "cizgili-gomlek-yesil-101",
+    "name": "Çizgili Gömlek",
+    "description": "Çizgili Gömlek, yeşil renkte, Twist Up koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "gomlek",
+    "brandSlug": "twist-up",
+    "price": 1069.99,
+    "oldPrice": null,
+    "color": "#6f8a75",
+    "colorName": "Yeşil",
+    "gallery": [
+      "#6f8a75",
+      "#617c67",
+      "#7b9681"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "rating": 4.8,
+    "reviewCount": 181,
+    "isNew": true,
+    "campaignSlugs": [
+      "yeni-sezon"
+    ]
+  },
+  {
+    "id": 102,
+    "slug": "kisa-kollu-gomlek-bej-102",
+    "name": "Kısa Kollu Gömlek",
+    "description": "Kısa Kollu Gömlek, bej renkte, Mira & Co koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "gomlek",
+    "brandSlug": "mira-co",
+    "price": 1249.99,
+    "oldPrice": null,
+    "color": "#d9cfc4",
+    "colorName": "Bej",
+    "gallery": [
+      "#d9cfc4",
+      "#cbc1b6",
+      "#e5dbd0"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "rating": 3.7,
+    "reviewCount": 149,
+    "isNew": true,
+    "campaignSlugs": [
+      "yeni-sezon"
+    ]
+  },
+  {
+    "id": 103,
+    "slug": "duz-renk-gomlek-lacivert-103",
+    "name": "Düz Renk Gömlek",
+    "description": "Düz Renk Gömlek, lacivert renkte, Twist Studio koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "gomlek",
+    "brandSlug": "twist-studio",
+    "price": 1109.99,
+    "oldPrice": 1319.99,
+    "color": "#2b3655",
+    "colorName": "Lacivert",
+    "gallery": [
+      "#2b3655",
+      "#1d2847",
+      "#374261"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "rating": 4.4,
+    "reviewCount": 149,
+    "isNew": true,
+    "campaignSlugs": [
+      "sweet-november",
+      "yeni-sezon"
+    ]
+  },
+  {
+    "id": 104,
+    "slug": "poplin-gomlek-kirmizi-104",
+    "name": "Poplin Gömlek",
+    "description": "Poplin Gömlek, kırmızı renkte, Twist Basic koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "gomlek",
+    "brandSlug": "twist-basic",
+    "price": 1039.99,
+    "oldPrice": null,
+    "color": "#b3202f",
+    "colorName": "Kırmızı",
+    "gallery": [
+      "#b3202f",
+      "#a51221",
+      "#bf2c3b"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "rating": 4.7,
+    "reviewCount": 295,
+    "isNew": false,
+    "campaignSlugs": []
+  },
+  {
+    "id": 105,
+    "slug": "oversize-gomlek-siyah-105",
+    "name": "Oversize Gömlek",
+    "description": "Oversize Gömlek, siyah renkte, Nora Atelier koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "gomlek",
+    "brandSlug": "nora-atelier",
+    "price": 609.99,
+    "oldPrice": null,
+    "color": "#2a2a2a",
+    "colorName": "Siyah",
+    "gallery": [
+      "#2a2a2a",
+      "#1c1c1c",
+      "#363636"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "rating": 3.9,
+    "reviewCount": 236,
+    "isNew": false,
+    "campaignSlugs": []
+  },
+  {
+    "id": 106,
+    "slug": "saten-gomlek-bordo-106",
+    "name": "Saten Gömlek",
+    "description": "Saten Gömlek, bordo renkte, Twist Denim koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "gomlek",
+    "brandSlug": "twist-denim",
+    "price": 1229.99,
+    "oldPrice": null,
+    "color": "#7d2e3c",
+    "colorName": "Bordo",
+    "gallery": [
+      "#7d2e3c",
+      "#6f202e",
+      "#893a48"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "rating": 4.8,
+    "reviewCount": 252,
+    "isNew": false,
+    "campaignSlugs": []
+  },
+  {
+    "id": 107,
+    "slug": "cizgili-gomlek-tas-107",
+    "name": "Çizgili Gömlek",
+    "description": "Çizgili Gömlek, taş renkte, Lume koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "gomlek",
+    "brandSlug": "lume",
+    "price": 819.99,
+    "oldPrice": null,
+    "color": "#b8b0a6",
+    "colorName": "Taş",
+    "gallery": [
+      "#b8b0a6",
+      "#aaa298",
+      "#c4bcb2"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "rating": 5,
+    "reviewCount": 69,
+    "isNew": false,
+    "campaignSlugs": []
+  },
+  {
+    "id": 108,
+    "slug": "kisa-kollu-gomlek-mavi-108",
+    "name": "Kısa Kollu Gömlek",
+    "description": "Kısa Kollu Gömlek, mavi renkte, Twist Active koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "gomlek",
+    "brandSlug": "twist-active",
+    "price": 1019.99,
+    "oldPrice": 1369.99,
+    "color": "#9fb0c0",
+    "colorName": "Mavi",
+    "gallery": [
+      "#9fb0c0",
+      "#91a2b2",
+      "#abbccc"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "rating": 4.2,
+    "reviewCount": 238,
+    "isNew": false,
+    "campaignSlugs": [
+      "sweet-november",
+      "sezon-sonu"
+    ]
+  },
+  {
+    "id": 109,
+    "slug": "omuz-cantasi-kahve-109",
+    "name": "Omuz Çantası",
+    "description": "Omuz Çantası, kahve renkte, Twist Denim koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "canta",
+    "brandSlug": "twist-denim",
+    "price": 2049.99,
+    "oldPrice": null,
+    "color": "#6b5d52",
+    "colorName": "Kahve",
+    "gallery": [
+      "#6b5d52",
+      "#5d4f44",
+      "#77695e"
+    ],
+    "sizes": [
+      "Tek Ebat"
+    ],
+    "rating": 3.8,
+    "reviewCount": 390,
+    "isNew": false,
+    "campaignSlugs": []
+  },
+  {
+    "id": 110,
+    "slug": "mini-capraz-canta-yesil-110",
+    "name": "Mini Çapraz Çanta",
+    "description": "Mini Çapraz Çanta, yeşil renkte, Lume koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "canta",
+    "brandSlug": "lume",
+    "price": 1069.99,
+    "oldPrice": null,
+    "color": "#6f8a75",
+    "colorName": "Yeşil",
+    "gallery": [
+      "#6f8a75",
+      "#617c67",
+      "#7b9681"
+    ],
+    "sizes": [
+      "Tek Ebat"
+    ],
+    "rating": 4.4,
+    "reviewCount": 218,
+    "isNew": false,
+    "campaignSlugs": []
+  },
+  {
+    "id": 111,
+    "slug": "tote-canta-bej-111",
+    "name": "Tote Çanta",
+    "description": "Tote Çanta, bej renkte, Twist Active koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "canta",
+    "brandSlug": "twist-active",
+    "price": 1739.99,
+    "oldPrice": null,
+    "color": "#d9cfc4",
+    "colorName": "Bej",
+    "gallery": [
+      "#d9cfc4",
+      "#cbc1b6",
+      "#e5dbd0"
+    ],
+    "sizes": [
+      "Tek Ebat"
+    ],
+    "rating": 3.5,
+    "reviewCount": 24,
+    "isNew": false,
+    "campaignSlugs": []
+  },
+  {
+    "id": 112,
+    "slug": "baget-canta-lacivert-112",
+    "name": "Baget Çanta",
+    "description": "Baget Çanta, lacivert renkte, Twist Up koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "canta",
+    "brandSlug": "twist-up",
+    "price": 939.99,
+    "oldPrice": null,
+    "color": "#2b3655",
+    "colorName": "Lacivert",
+    "gallery": [
+      "#2b3655",
+      "#1d2847",
+      "#374261"
+    ],
+    "sizes": [
+      "Tek Ebat"
+    ],
+    "rating": 3.6,
+    "reviewCount": 209,
+    "isNew": true,
+    "campaignSlugs": [
+      "yeni-sezon"
+    ]
+  },
+  {
+    "id": 113,
+    "slug": "sirt-cantasi-kirmizi-113",
+    "name": "Sırt Çantası",
+    "description": "Sırt Çantası, kırmızı renkte, Mira & Co koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "canta",
+    "brandSlug": "mira-co",
+    "price": 889.99,
+    "oldPrice": null,
+    "color": "#b3202f",
+    "colorName": "Kırmızı",
+    "gallery": [
+      "#b3202f",
+      "#a51221",
+      "#bf2c3b"
+    ],
+    "sizes": [
+      "Tek Ebat"
+    ],
+    "rating": 3.5,
+    "reviewCount": 162,
+    "isNew": false,
+    "campaignSlugs": []
+  },
+  {
+    "id": 114,
+    "slug": "clutch-canta-siyah-114",
+    "name": "Clutch Çanta",
+    "description": "Clutch Çanta, siyah renkte, Twist Studio koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "canta",
+    "brandSlug": "twist-studio",
+    "price": 2039.99,
+    "oldPrice": null,
+    "color": "#2a2a2a",
+    "colorName": "Siyah",
+    "gallery": [
+      "#2a2a2a",
+      "#1c1c1c",
+      "#363636"
+    ],
+    "sizes": [
+      "Tek Ebat"
+    ],
+    "rating": 4.6,
+    "reviewCount": 261,
+    "isNew": true,
+    "campaignSlugs": [
+      "yeni-sezon"
+    ]
+  },
+  {
+    "id": 115,
+    "slug": "omuz-cantasi-bordo-115",
+    "name": "Omuz Çantası",
+    "description": "Omuz Çantası, bordo renkte, Twist Basic koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "canta",
+    "brandSlug": "twist-basic",
+    "price": 869.99,
+    "oldPrice": null,
+    "color": "#7d2e3c",
+    "colorName": "Bordo",
+    "gallery": [
+      "#7d2e3c",
+      "#6f202e",
+      "#893a48"
+    ],
+    "sizes": [
+      "Tek Ebat"
+    ],
+    "rating": 4.8,
+    "reviewCount": 232,
+    "isNew": false,
+    "campaignSlugs": []
+  },
+  {
+    "id": 116,
+    "slug": "mini-capraz-canta-tas-116",
+    "name": "Mini Çapraz Çanta",
+    "description": "Mini Çapraz Çanta, taş renkte, Nora Atelier koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "canta",
+    "brandSlug": "nora-atelier",
+    "price": 1419.99,
+    "oldPrice": null,
+    "color": "#b8b0a6",
+    "colorName": "Taş",
+    "gallery": [
+      "#b8b0a6",
+      "#aaa298",
+      "#c4bcb2"
+    ],
+    "sizes": [
+      "Tek Ebat"
+    ],
+    "rating": 4.4,
+    "reviewCount": 77,
+    "isNew": false,
+    "campaignSlugs": []
+  },
+  {
+    "id": 117,
+    "slug": "tote-canta-mavi-117",
+    "name": "Tote Çanta",
+    "description": "Tote Çanta, mavi renkte, Twist Denim koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "canta",
+    "brandSlug": "twist-denim",
+    "price": 999.99,
+    "oldPrice": null,
+    "color": "#9fb0c0",
+    "colorName": "Mavi",
+    "gallery": [
+      "#9fb0c0",
+      "#91a2b2",
+      "#abbccc"
+    ],
+    "sizes": [
+      "Tek Ebat"
+    ],
+    "rating": 3.9,
+    "reviewCount": 369,
+    "isNew": false,
+    "campaignSlugs": []
+  },
+  {
+    "id": 118,
+    "slug": "baget-canta-ekru-118",
+    "name": "Baget Çanta",
+    "description": "Baget Çanta, ekru renkte, Lume koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "canta",
+    "brandSlug": "lume",
+    "price": 2209.99,
+    "oldPrice": null,
+    "color": "#e9e1d3",
+    "colorName": "Ekru",
+    "gallery": [
+      "#e9e1d3",
+      "#dbd3c5",
+      "#f5eddf"
+    ],
+    "sizes": [
+      "Tek Ebat"
+    ],
+    "rating": 4,
+    "reviewCount": 266,
+    "isNew": false,
+    "campaignSlugs": []
+  },
+  {
+    "id": 119,
+    "slug": "sirt-cantasi-antrasit-119",
+    "name": "Sırt Çantası",
+    "description": "Sırt Çantası, antrasit renkte, Twist Active koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "canta",
+    "brandSlug": "twist-active",
+    "price": 2269.99,
+    "oldPrice": null,
+    "color": "#4a4a4f",
+    "colorName": "Antrasit",
+    "gallery": [
+      "#4a4a4f",
+      "#3c3c41",
+      "#56565b"
+    ],
+    "sizes": [
+      "Tek Ebat"
+    ],
+    "rating": 4,
+    "reviewCount": 363,
+    "isNew": false,
+    "campaignSlugs": []
+  },
+  {
+    "id": 120,
+    "slug": "clutch-canta-pudra-120",
+    "name": "Clutch Çanta",
+    "description": "Clutch Çanta, pudra renkte, Twist Up koleksiyonundan. Rahat kalıbı ve kaliteli kumaşıyla günlük kullanıma uygundur.",
+    "categorySlug": "canta",
+    "brandSlug": "twist-up",
+    "price": 1559.99,
+    "oldPrice": null,
+    "color": "#e8d5cf",
+    "colorName": "Pudra",
+    "gallery": [
+      "#e8d5cf",
+      "#dac7c1",
+      "#f4e1db"
+    ],
+    "sizes": [
+      "Tek Ebat"
+    ],
+    "rating": 3.7,
+    "reviewCount": 127,
+    "isNew": true,
+    "campaignSlugs": [
+      "yeni-sezon"
+    ]
+  }
+]

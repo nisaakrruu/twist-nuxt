@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "slug": "elbise",
+    "name": "Elbise",
+    "productCount": 12
+  },
+  {
+    "id": 2,
+    "slug": "triko-kazak",
+    "name": "Triko & Kazak",
+    "productCount": 12
+  },
+  {
+    "id": 3,
+    "slug": "etek",
+    "name": "Etek",
+    "productCount": 12
+  },
+  {
+    "id": 4,
+    "slug": "pantolon",
+    "name": "Pantolon",
+    "productCount": 12
+  },
+  {
+    "id": 5,
+    "slug": "jean",
+    "name": "Jean",
+    "productCount": 12
+  },
+  {
+    "id": 6,
+    "slug": "ceket",
+    "name": "Ceket",
+    "productCount": 12
+  },
+  {
+    "id": 7,
+    "slug": "dis-giyim",
+    "name": "Dış Giyim",
+    "productCount": 12
+  },
+  {
+    "id": 8,
+    "slug": "tisort",
+    "name": "Tişört",
+    "productCount": 12
+  },
+  {
+    "id": 9,
+    "slug": "gomlek",
+    "name": "Gömlek",
+    "productCount": 12
+  },
+  {
+    "id": 10,
+    "slug": "canta",
+    "name": "Çanta",
+    "productCount": 12
+  }
+]

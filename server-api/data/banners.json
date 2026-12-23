@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "title": "SWEET NOVEMBER",
+    "subtitle": "Kasım fırsatları",
+    "color": "#e8d5cf",
+    "link": "/campaign/sweet-november",
+    "placement": "hero"
+  },
+  {
+    "id": 2,
+    "title": "YENİ SEZON",
+    "subtitle": "Sonbahar / Kış",
+    "color": "#d9d2c5",
+    "link": "/campaign/yeni-sezon",
+    "placement": "hero"
+  },
+  {
+    "id": 3,
+    "title": "URBAN LEATHER",
+    "subtitle": "",
+    "color": "#cbbfb3",
+    "link": "/category/ceket",
+    "placement": "trend"
+  },
+  {
+    "id": 4,
+    "title": "TOTAL LOOK",
+    "subtitle": "",
+    "color": "#d8d0c8",
+    "link": "/category/elbise",
+    "placement": "trend"
+  },
+  {
+    "id": 5,
+    "title": "DENIM",
+    "subtitle": "",
+    "color": "#b9c6d3",
+    "link": "/campaign/denim-gunleri",
+    "placement": "trend"
+  }
+]

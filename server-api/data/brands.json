@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "slug": "twist-basic",
+    "name": "Twist Basic",
+    "description": "Her gün giyilebilen sade parçalar."
+  },
+  {
+    "id": 2,
+    "slug": "twist-up",
+    "name": "Twist Up",
+    "description": "Genç ve enerjik koleksiyon."
+  },
+  {
+    "id": 3,
+    "slug": "twist-denim",
+    "name": "Twist Denim",
+    "description": "Jean ve denim koleksiyonu."
+  },
+  {
+    "id": 4,
+    "slug": "twist-studio",
+    "name": "Twist Studio",
+    "description": "Modern kesimler ve özel tasarımlar."
+  },
+  {
+    "id": 5,
+    "slug": "twist-active",
+    "name": "Twist Active",
+    "description": "Rahat ve spor çizgili parçalar."
+  },
+  {
+    "id": 6,
+    "slug": "nora-atelier",
+    "name": "Nora Atelier",
+    "description": "Zarif ve şık günlük giyim."
+  },
+  {
+    "id": 7,
+    "slug": "mira-co",
+    "name": "Mira & Co",
+    "description": "Doğal kumaşlı koleksiyon."
+  },
+  {
+    "id": 8,
+    "slug": "lume",
+    "name": "Lume",
+    "description": "Aksesuar ve çanta koleksiyonu."
+  }
+]
