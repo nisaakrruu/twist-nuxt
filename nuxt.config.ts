@@ -1,5 +1,5 @@
 export default defineNuxtConfig({
-  compatibilityDate: '2025-07-15',
+  compatibilityDate: '2025-07-15', // kendi dosyandaki değeri koru
   devtools: { enabled: true },
 
   modules: ['@pinia/nuxt'],
