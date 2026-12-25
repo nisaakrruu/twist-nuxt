@@ -6,6 +6,8 @@ const STORAGE_KEY = 'twist-cart'
 
 export const useCartStore = defineStore('cart', () => {
   const items = ref<CartItem[]>([])
+  // Tarayıcı belleğinden okuma bitti mi? (sepet sayfası bunu bekler)
+  const loaded = ref(false)
 
   const totalCount = computed(() => items.value.reduce((sum, i) => sum + i.quantity, 0))
   const totalPrice = computed(() =>
@@ -48,11 +50,14 @@ export const useCartStore = defineStore('cart', () => {
   function load(): void {
     try {
       const raw = localStorage.getItem(STORAGE_KEY)
-      if (!raw) return
-      const parsed: unknown = JSON.parse(raw)
-      if (Array.isArray(parsed)) items.value = parsed as CartItem[]
+      if (raw) {
+        const parsed: unknown = JSON.parse(raw)
+        if (Array.isArray(parsed)) items.value = parsed as CartItem[]
+      }
     } catch {
       items.value = []
+    } finally {
+      loaded.value = true
     }
   }
 
@@ -60,5 +65,5 @@ export const useCartStore = defineStore('cart', () => {
     localStorage.setItem(STORAGE_KEY, JSON.stringify(items.value))
   }
 
-  return { items, totalCount, totalPrice, addItem, removeItem, setQuantity, clear, load, save }
+  return { items, loaded, totalCount, totalPrice, addItem, removeItem, setQuantity, clear, load, save }
 })
