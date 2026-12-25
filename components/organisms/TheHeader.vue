@@ -1,6 +1,7 @@
 <script setup lang="ts">
 const route = useRoute()
 const cart = useCartStore()
+const { isLoggedIn } = useAuth()
 const { data: categories } = useCategories()
 
 const menuOpen = ref(false)
@@ -48,6 +49,17 @@ function onSearch(text: string): void {
     </div>
 
     <div class="header__icons">
+      <!-- Giriş durumu sadece tarayıcıda bilinir, sunucu ile tarayıcı HTML'i aynı kalsın diye ClientOnly -->
+      <ClientOnly>
+        <IconLink
+          :to="isLoggedIn ? '/account' : '/login'"
+          icon="user"
+          :label="isLoggedIn ? 'Hesabım' : 'Giriş yap'"
+        />
+        <template #fallback>
+          <IconLink to="/login" icon="user" label="Giriş yap" />
+        </template>
+      </ClientOnly>
       <IconLink to="/cart" icon="bag" label="Sepetim" :count="cart.totalCount" />
     </div>
   </header>

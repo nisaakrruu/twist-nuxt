@@ -1,7 +1,7 @@
 <script setup lang="ts">
 interface Props {
   to: string
-  icon: 'heart' | 'bag'
+  icon: 'heart' | 'bag' | 'user'
   label: string
   count?: number
 }

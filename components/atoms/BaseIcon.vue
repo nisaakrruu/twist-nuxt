@@ -1,6 +1,6 @@
 <script setup lang="ts">
 interface Props {
-  name: 'heart' | 'bag' | 'menu' | 'close'
+  name: 'heart' | 'bag' | 'menu' | 'close' | 'user'
   size?: number
   filled?: boolean
 }
@@ -35,6 +35,10 @@ withDefaults(defineProps<Props>(), {
       <line x1="3" y1="6" x2="21" y2="6" />
       <line x1="3" y1="12" x2="21" y2="12" />
       <line x1="3" y1="18" x2="21" y2="18" />
+    </template>
+    <template v-else-if="name === 'user'">
+      <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
+      <circle cx="12" cy="7" r="4" />
     </template>
     <template v-else>
       <line x1="5" y1="5" x2="19" y2="19" />
