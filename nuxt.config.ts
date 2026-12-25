@@ -13,11 +13,19 @@ export default defineNuxtConfig({
   runtimeConfig: {
     public: {
       apiBase: 'http://127.0.0.1:3001/api',
+            firebaseApiKey: '',
+      firebaseAuthDomain: '',
+      firebaseProjectId: '',
+      firebaseAppId: '',
     },
   },
   // Sayfa bazlı render modu. Sepet kullanıcıya özel olduğu için sadece tarayıcıda çalışır (CSR)
   routeRules: {
     '/cart': { ssr: false },
+        '/login': { ssr: false },
+    '/register': { ssr: false },
+    '/forgot-password': { ssr: false },
+    '/account/**': { ssr: false },
   },
   typescript: {
     strict: true,
