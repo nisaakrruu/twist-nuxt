@@ -12,3 +12,4 @@ Kullanılan araç: Claude (Anthropic) sohbet arayüzü.
 | 6 | Sepet ve favoriler | Pinia store'ları ve `localStorage` ile kalıcılık eklendi. | Sepet ve favori davranışlarını elle test ettim. |
 | 7 | Gereksinim analizi | Hocanın PDF'ini verip mevcut projeyi karşılaştırmasını istedim. | Mevcut projenin Nuxt/TypeScript/API/Firebase gereksinimlerini karşılamadığı tespit edildi, yeni bir Nuxt 3 projesine geçmeye karar verdim. |
 | 8 | Nuxt sürümü | Yeni projelerin varsayılanı Nuxt 4 olduğu için hangi sürüm kullanılmalı? | PDF'te Nuxt 3 yazdığı için `-t v3` şablonuyla Nuxt 3 kurmaya karar verdim. |
+| 9 | Express API ve veri | PDF'teki gereksinimlere göre Express API, tipler ve örnek veri üret. | Kod önce test edilerek verildi. Uçları tarayıcıdan elle denedim, hatalı sort ve olmayan ürün için hata yanıtlarını kontrol ettim. |
