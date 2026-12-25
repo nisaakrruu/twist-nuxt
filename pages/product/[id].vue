@@ -65,7 +65,7 @@ useSeoMeta({
 </script>
 
 <template>
-  <main v-if="product" class="detail">
+  <div v-if="product" class="detail">
     <Breadcrumb :items="breadcrumb" class="detail__crumbs" />
 
     <ProductGallery :images="product.gallery" :alt="product.name" />
@@ -97,7 +97,7 @@ useSeoMeta({
       <h2>Benzer Ürünler</h2>
       <ProductGrid :products="similar" />
     </section>
-  </main>
+  </div>
 </template>
 
 <style scoped>

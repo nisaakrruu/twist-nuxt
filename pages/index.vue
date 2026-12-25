@@ -26,7 +26,7 @@ function selectCategory(slug: string) {
 </script>
 
 <template>
-  <main style="padding: 40px">
+  <section style="padding: 40px">
     <h1 style="margin-bottom: 16px">Yepyeni</h1>
 
     <div style="display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 24px">
@@ -67,5 +67,5 @@ function selectCategory(slug: string) {
         </BaseButton>
       </div>
     </template>
-  </main>
+  </section>
 </template>

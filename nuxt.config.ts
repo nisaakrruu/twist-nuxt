@@ -15,7 +15,10 @@ export default defineNuxtConfig({
       apiBase: 'http://127.0.0.1:3001/api',
     },
   },
-
+  // Sayfa bazlı render modu. Sepet kullanıcıya özel olduğu için sadece tarayıcıda çalışır (CSR)
+  routeRules: {
+    '/cart': { ssr: false },
+  },
   typescript: {
     strict: true,
     typeCheck: true,
