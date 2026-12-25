@@ -7,6 +7,13 @@ export interface User {
   phone?: string
 }
 
+// Firestore'daki users/{uid} belgesi
+export interface UserProfile {
+  displayName: string
+  email: string
+  phone: string
+}
+
 export interface Address {
   id: string
   title: string
@@ -17,6 +24,9 @@ export interface Address {
   line: string
   zipCode: string
 }
+
+// Yeni adres eklerken id Firestore tarafından verilir
+export type AddressInput = Omit<Address, 'id'>
 
 export interface CartItem {
   product: Product
